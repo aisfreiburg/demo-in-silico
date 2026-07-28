@@ -25,6 +25,6 @@ Figure 5. Molecular function enrichment indicated the location in which the over
 <img width="5274" height="2946" alt="enrichment_Process_sim0 8_graph" src="https://github.com/user-attachments/assets/f71378e2-a42a-4391-a5c4-3dbd20e69c5e" />
 Figure 6. Biological process enrichment highlighted the mechanisms involving the overlapping genes that predominantly functioned in reproductive structure development. 
 
-Furthermore, visualisation using Cytoscape was performed by combining 3 different files including Chaga mushrooms targets for all compounds, the top 20 overlapping genes based on degree, and the KEGG enrichment result, leading to the network of the complex mechanisms of Chaga mushrooms against CRC. This visualisation highlighted that only 9 compounds had direct mechanisms to CRC-related genes, including tangeretin, ellagic acid, protocatechuic aldehyde, catechin, p-coumaric acid, ergosterol, vanillic acid, caffeate, and p-MCA. Then, the figure showed 
+Furthermore, visualisation using Cytoscape was performed by combining 3 different files including Chaga mushrooms targets for all compounds, the top 20 overlapping genes based on degree, and the KEGG enrichment result, leading to the network of the complex mechanisms of Chaga mushrooms against CRC. 
 <img width="1640" height="1084" alt="Merged Network(111)" src="https://github.com/user-attachments/assets/65450986-2949-4cf0-8c23-d1a712d4a021" />
 Figure 7. Visualisation using Cytoscape.
